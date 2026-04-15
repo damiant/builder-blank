@@ -1,0 +1,7 @@
+{
+    "builder.launchType": "desktop",
+    "builder.serverUrl": "http://localhost:4000",
+    "builder.command": "npm run start",
+    "builder.runDevServer": true,
+    "builder.autoDetectDevServer": true
+}
